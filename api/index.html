@@ -1,0 +1,69 @@
+<!-- Nombre: Joel Yujra Huanca - CI: 12345678 -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Buscador de Digimon</title>
+
+  <script src="app.js" defer></script>
+  <style>
+    body {
+      font-family: Arial;
+      background-color: #a0f7f7;
+      padding: 20px;
+      text-align: center;
+    }
+    h1 { 
+      color: #ffffff; 
+      border: 5px solid #ff4747;
+      background-color: rgb(255, 133, 133);
+    }
+    label{
+      color: #000000; 
+    }
+    input, select, button {
+      border: 5px solid #ffe600;
+      padding: 10px;
+      background-color: #f0f881;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+    }
+    th, td {
+      border: 5px solid #ff7bff;
+      background-color: #ffe0f3;
+      padding: 8px;
+      text-align: left;
+    }
+    th {
+      background-color: #ffe0f3;
+    }
+
+  </style>
+</head>
+<body>
+  <h1>Buscador de Digimon</h1>
+
+  <label for="tipo">Buscar por:</label>
+  <select id="tipo">
+    <option value="nombre">Nombre</option>
+    <option value="nivel">Nivel</option>
+    <option value="todos">Todos</option>
+  </select>
+
+  <input type="text" id="valor" placeholder="Ejemplo: rookie o agumon">
+  <button id="buscar">Buscar</button>
+
+  <table id="tabla">
+    <thead>
+      <tr>
+        <th>Nombre</th>
+        <th>Nivel</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+</body>
+</html>

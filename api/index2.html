@@ -1,0 +1,74 @@
+<!-- Nombre: Joel Yujra Huanca - CI: 10916168 -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Galería Pokemon</title>
+  <script src="app2.js" defer></script>
+  <style>
+    body {
+      font-family: Arial;
+       background: linear-gradient(to right, #e67171, #feca57);
+      text-align: center;
+      padding: 20px;
+    }
+    h1 {
+      font-size: 2em;
+      background: linear-gradient(to right, #690a0a6e, #ffbb0085);
+    }
+    #buscador {
+      margin-bottom: 20px;
+    }
+    input, button {
+      padding: 8px;
+      margin: 5px;
+    }
+    #galeria {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+      gap: 15px;
+      margin-top: 20px;
+    }
+    .pokemon {
+      background-color: rgba(214, 39, 39, 0.63);
+      border-radius: 10px;
+      padding: 10px;
+      box-shadow: 0 2px 4px rgba(4,0,0,2);
+    }
+    .pokemon img {
+      width: 96px;
+      height: 96px;
+    }
+    #paginacion {
+      margin-top: 20px;
+    }
+    button {
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      background-color: #e0634c;
+      color: white;
+      font-weight: bold;
+      
+    }
+    button:disabled {
+      background-color: rgb(180, 39, 39);
+      cursor: not-allowed;
+    }
+  </style>
+
+</head>
+<body>
+  <h1>Galería de Pokémon</h1>
+  <div id="buscador">
+    <input type="text" id="filtro" placeholder="Buscar Pokémon por su nombre">
+    <button id="buscar">Buscar</button>
+  </div>
+  <div id="galeria"></div>
+  <div id="paginacion">
+    <button id="anterior">Anterior</button>
+    <span id="pagina"></span>
+    <button id="siguiente">Siguiente</button>
+  </div>
+</body>
+</html>
